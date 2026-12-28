@@ -1063,7 +1063,7 @@ dialog.bakis[open] {
   display: flex;
   flex-direction: column;
 }
-/* Aynı satırdaki kartların altları aynı hizada biter */
+/* Kart altları aynı hizada biter */
 .belge p {
   margin-top: auto;
 }
